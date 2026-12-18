@@ -17,5 +17,5 @@ When the button is pressed (GPIO 18), the LED (GPIO 23) turns ON. When released,
 | LED       | GPIO 23   |
 
 ## Part of
-[EC Simplified](https://youtube.com/@ec-simplified) — ESP32 beginner series
+[EC Simplified](https://www.youtube.com/@ECSimplifiedKannada) — ESP32 beginner series
 
